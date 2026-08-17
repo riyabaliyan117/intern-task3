@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Explore Properties | EstateEase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="container nav">
+
+            <a class="brand" href="index.html">
+                Estate<span>Ease</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a class="active" href="properties.html">
+                    Properties
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="submissions.html">
+                    Submissions
+                </a>
+
+            </nav>
+
+            <a class="nav-cta" href="contact.html">
+                Enquire Today
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="page-intro">
+
+            <div class="container">
+
+                <div class="eyebrow">
+                    Find a place to call yours
+                </div>
+
+                <h1>
+                    Explore Properties
+                </h1>
+
+                <p>
+                    Discover homes and investment opportunities selected for every lifestyle.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="section container">
+
+            <form id="propertyFilters" class="filter-panel">
+
+                <div class="field">
+
+                    <label for="location">
+                        Search by location
+                    </label>
+
+                    <input
+                        id="location"
+                        name="location"
+                        placeholder="Gurgaon, Noida..."
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="type">
+                        Property type
+                    </label>
+
+                    <select id="type" name="type">
+
+                        <option value="">
+                            All types
+                        </option>
+
+                        <option>
+                            Villa
+                        </option>
+
+                        <option>
+                            Apartment
+                        </option>
+
+                        <option>
+                            Independent Home
+                        </option>
+
+                        <option>
+                            Studio
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="min">
+                        Minimum price
+                    </label>
+
+                    <input
+                        id="min"
+                        name="min"
+                        type="number"
+                        min="0"
+                        placeholder="₹ min"
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="max">
+                        Maximum price
+                    </label>
+
+                    <input
+                        id="max"
+                        name="max"
+                        type="number"
+                        min="0"
+                        placeholder="₹ max"
+                    >
+
+                </div>
+
+
+                <div class="field">
+
+                    <label for="beds">
+                        Bedrooms
+                    </label>
+
+                    <select id="beds" name="beds">
+
+                        <option value="">
+                            Any bedrooms
+                        </option>
+
+                        <option value="1">
+                            1+ beds
+                        </option>
+
+                        <option value="2">
+                            2+ beds
+                        </option>
+
+                        <option value="3">
+                            3+ beds
+                        </option>
+
+                        <option value="4">
+                            4+ beds
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-actions">
+
+                    <button
+                        class="btn btn-primary"
+                        type="submit"
+                    >
+                        Apply Filters
+                    </button>
+
+                    <button
+                        class="btn btn-outline"
+                        type="reset"
+                    >
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <p class="count-note" data-result-count>
+                Showing 8 of 8 properties
+            </p>
+
+
+            <div
+                class="property-grid"
+                data-property-grid
+            >
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a class="brand" href="index.html">
+                    Estate<span>Ease</span>
+                </a>
+
+                <p>
+                    Find Your Place. Build Your Future.
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">
+                        ig
+                    </a>
+
+                    <a href="#">
+                        f
+                    </a>
+
+                    <a href="#">
+                        in
+                    </a>
+
+                    <a href="#">
+                        x
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Quick Links
+                </h3>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="properties.html">
+                    Properties
+                </a>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+                <a href="submissions.html">
+                    Submissions
+                </a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Services
+                </h3>
+
+                <a href="properties.html">
+                    Buy Property
+                </a>
+
+                <a href="contact.html">
+                    Sell Property
+                </a>
+
+                <a href="properties.html">
+                    Rent Property
+                </a>
+
+                <a href="contact.html">
+                    Property Consultation
+                </a>
+
+            </div>
+
+
+            <div class="footer-col">
+
+                <h3>
+                    Visit us
+                </h3>
+
+                <p>
+                    Ghaziabad, Uttar Pradesh, India
+                </p>
+
+                <p>
+                    +91 98765 43210
+                    <br>
+                    hello@estateease.com
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 EstateEase. All Rights Reserved.
+            </span>
+
+            <span>
+                Demo website · Built for frontend learning
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
